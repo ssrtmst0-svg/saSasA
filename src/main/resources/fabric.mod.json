@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "waterlevel",
+  "version": "1.0.0",
+  "name": "Water Level",
+  "description": "Shows water levels: crosshair readout, and floating numbers on water while sneaking.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.waterlevel.WaterLevelClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
